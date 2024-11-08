@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    
+    <!-- Lien vers le fichier CSS externe -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Angéline Pinilo</h1>
+
+    <!-- Menu burger -->
+    <div class="menu-container">
+        <div class="burger-icon" onclick="toggleMenu()">
+            &#9776; <!-- Symbole de burger -->
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="#">Cartes thématiques</a>
+                <ul>
+                    <li><a href="#">Cartes bivariées</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Cartes interactives</a>
+                <ul>
+                    <li><a href="pages/transports_mapbox.html">Transports avec Mapbox</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">Automatisation</a>
+                <ul>
+                    <li><a href="#">Préparation de projet Qgis</a></li>
+                    <li><a href="#">Création de formulaires Qfield</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Lien vers le fichier JS externe -->
+    <script src="script.js"></script>
+</body>
+
+</html>
