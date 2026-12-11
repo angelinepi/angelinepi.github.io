@@ -1,5 +1,5 @@
 ---
-title: Bienvenu.e sur le portfolio github d'Angéline Pinilo
+title: Portfolio Angéline Pinilo
 ---
 
 <!--
