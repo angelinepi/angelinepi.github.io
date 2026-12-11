@@ -1,7 +1,7 @@
 ---
 title: GeoJourney
 description: Pluging QGIS qui transforme un semi de points ordonnés en carte itinérante.
-image: image/apercu_mon_theme.png
+image: image/geo_journey_style2.png
 ordre: 2
 bientot: false
 ---

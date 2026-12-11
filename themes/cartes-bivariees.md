@@ -1,9 +1,8 @@
 ---
 title: Cartes bivariées
 description: Croiser deux indicateurs sur une même carte
-image: image/apercu_bivariee.png
+image: image/apercu_bivariee_richesse.png
 ordre: 3
-bientot: false
 ---
 
 [← Retour à l'accueil](../index.md)
