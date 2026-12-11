@@ -22,14 +22,17 @@ TODO : une ou deux phrases de présentation (métier, spécialités : cartograph
 
 ## Sommaire
 
-- [Géocodage](#gécodage)
-<!-- - [Cartes thématiques](#cartes-thématiques)
+- [Géocodage](#géocodage)
+
+<!-- 
+- [Cartes thématiques](#cartes-thématiques)
   - [Cartes bivariées](#cartes-bivariées)
 - [Cartes interactives](#cartes-interactives)
   - [Transports avec Mapbox](#transports-avec-mapbox)
 - [Automatisation](#automatisation)
   - [Préparation de projet QGIS](#préparation-de-projet-qgis)
-  - [Création de formulaires QField](#création-de-formulaires-qfield) -->
+  - [Création de formulaires QField](#création-de-formulaires-qfield) 
+-->
 
 ---
 
@@ -67,6 +70,7 @@ TODO : description.
 
 ---
 
+<!--
 ## Automatisation
 
 ### Préparation de projet QGIS
@@ -82,3 +86,4 @@ TODO : description.
 ## Contact
 
 TODO : e-mail, LinkedIn, GitHub…
+-->
