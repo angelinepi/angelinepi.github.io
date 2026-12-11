@@ -3,7 +3,6 @@ title: GeoJourney
 description: Pluging QGIS qui transforme un semi de points ordonnés en carte itinérante.
 image: image/geo_journey_style2.png
 ordre: 2
-bientot: false
 ---
 
 <!--
@@ -27,7 +26,7 @@ bientot: false
 # GeoJourney
 
 D'abord réalisé sous forme de Modeleur QGIS puis converti en pluging installable, GeoJourney est un outil que j'ai développé pour transformer et cartographier, de manière automatique, un semi de points ordonnés en un itinéraire numéroté et étiqueté.  
-La version actuelle ne trace pas de chemin mais relis les point par des segments fléchés.
+La version actuelle ne trace pas de chemin mais relie les points par des segments fléchés.
 
 [![Aperçu](../image/geo_journey_style2.png)](../image/geo_journey_style2.png)
 
