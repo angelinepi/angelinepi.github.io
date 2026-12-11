@@ -1,0 +1,21 @@
+<style>
+.galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.2rem; margin: 1.5rem 0 2rem; }
+.markdown-body .carte, .carte { display: flex; flex-direction: column; border: 1px solid #d0d7de; border-radius: 10px; overflow: hidden; background: #fff; color: inherit; text-decoration: none; transition: box-shadow .15s ease, transform .15s ease; }
+.markdown-body a.carte:hover { box-shadow: 0 6px 18px rgba(0, 0, 0, .12); transform: translateY(-2px); text-decoration: none; }
+.carte-image { aspect-ratio: 16 / 10; background: #eef1f4; display: flex; align-items: center; justify-content: center; color: #8b949e; font-size: .9rem; overflow: hidden; }
+.markdown-body .carte-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.carte-texte { padding: .8rem 1rem 1rem; }
+.carte-titre { display: block; font-weight: 600; font-size: 1.05rem; margin-bottom: .3rem; }
+.markdown-body .carte-texte p { margin: 0; font-size: .9rem; color: #57606a; }
+.carte.bientot { opacity: .6; }
+.carte .badge { display: inline-block; margin-left: .4rem; padding: .05rem .45rem; border-radius: 999px; background: #eaeef2; color: #57606a; font-size: .75rem; font-weight: 500; vertical-align: middle; }
+</style>
+{%- assign themes = site.pages | where_exp: "p", "p.path contains 'themes/'" | sort: "ordre", "last" -%}
+<div class="galerie">
+{%- for t in themes -%}
+{%- if t.bientot -%}<div class="carte bientot">{%- else -%}<a class="carte" href="{{ t.url | relative_url }}">{%- endif -%}
+<div class="carte-image">{%- if t.image -%}<img src="{{ t.image | relative_url }}" alt="Aperçu : {{ t.title | escape }}" loading="lazy">{%- else -%}<span>Aperçu à venir</span>{%- endif -%}</div>
+<div class="carte-texte"><span class="carte-titre">{{ t.title }}{%- if t.bientot -%}<span class="badge">Bientôt</span>{%- endif -%}</span><p>{{ t.description }}</p></div>
+{%- if t.bientot -%}</div>{%- else -%}</a>{%- endif -%}
+{%- endfor -%}
+</div>

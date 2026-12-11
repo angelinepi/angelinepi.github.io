@@ -1,0 +1,10 @@
+# Réglages du site (GitHub Pages)
+title: Angéline Pinilo
+description: Portfolio de cartographie et SIG
+lang: fr
+
+# Fichiers du dépôt à ne pas publier
+exclude:
+  - .vscode
+  - old-index.html
+  - README.md
