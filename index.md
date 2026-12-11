@@ -52,6 +52,8 @@ TODO : une ou deux phrases de présentation (métier, spécialités : cartograph
 <u>Résultats :</u>  
 Une [carte interactive](pages/comparaison_geocodage.html) sur les 2 183 établissements du code postal 35750 (périmètre restreint pour que la page reste légère à l'affichage). À gauche, les points géocodés (BAN) ; à droite, les points SIRENE. Les zooms et déplacements sont synchronisés, et un clic sur un point fait clignoter son équivalent sur l'autre carte. Couleurs : vert = bien retrouvé, orange = divergent, bleu = ajouté.
 
+[![Aperçu de la carte de comparaison du géocodage](image/apercu_geocodage.png)](pages/comparaison_geocodage.html)
+
 <!--
 ## Cartes thématiques
 
