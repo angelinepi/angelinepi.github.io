@@ -23,4 +23,4 @@ QGIS
 
 <u>Résultats :</u> 
 
-[![Taux de pauvreté vs. Part des impôts dans le revenu disponible](../image/apercu_bivariee_richesse.png)](../image/bivariee_richesses.pdf)
+[![Taux de pauvreté vs. Part des impôts dans le revenu disponible](../image/apercu_bivariee_richesse.png){: style="max-height: 75vh; width: auto; display: block; margin: 0 auto;"}](../image/bivariee_richesses.pdf)
