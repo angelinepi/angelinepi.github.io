@@ -1,5 +1,5 @@
 ---
-title: Mon Portfolio
+title: Angéline Pinilo
 ---
 
 <!--
@@ -22,16 +22,20 @@ TODO : une ou deux phrases de présentation (métier, spécialités : cartograph
 
 ## Sommaire
 
-- [Cartes thématiques](#cartes-thématiques)
+- [Géocodage](#gécodage)
+<!-- - [Cartes thématiques](#cartes-thématiques)
   - [Cartes bivariées](#cartes-bivariées)
 - [Cartes interactives](#cartes-interactives)
   - [Transports avec Mapbox](#transports-avec-mapbox)
 - [Automatisation](#automatisation)
   - [Préparation de projet QGIS](#préparation-de-projet-qgis)
-  - [Création de formulaires QField](#création-de-formulaires-qfield)
+  - [Création de formulaires QField](#création-de-formulaires-qfield) -->
 
 ---
 
+## Géocodage
+
+<!--
 ## Cartes thématiques
 
 ### Cartes bivariées
@@ -51,6 +55,7 @@ TODO : courte description de la carte (sujet, données, source, outil utilisé).
 TODO : courte description du projet.
 
 [Ouvrir la carte interactive](pages/transports_mapbox.html)
+-->
 
 <!-- Page présente dans le dossier pages/ mais pas encore au menu :
 ### Comparaison de géocodage
