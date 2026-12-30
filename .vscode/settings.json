@@ -1,0 +1,10 @@
+{
+    "liveServer.settings.port": 5501,
+    // Coller en Markdown : coller du texte simple, sans traitement automatique (évite le sablier au collage)
+    "markdown.editor.updateLinksOnPaste.enabled": false,
+    "markdown.editor.pasteUrlAsFormattedLink.enabled": "never",
+    "markdown.editor.filePaste.enabled": "never",
+    "[markdown]": {
+        "editor.pasteAs.enabled": false
+    }
+}
