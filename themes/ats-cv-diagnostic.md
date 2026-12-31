@@ -1,6 +1,6 @@
 ---
 title: Diagnostic de CV pour ATS
-description: Vérifier la compatibilité d'in CV pour les ATS
+description: Vérifier la compatibilité d'un CV pour les ATS
 image: image/apercu_mon_theme.png
 ordre: 1
 section: autre
